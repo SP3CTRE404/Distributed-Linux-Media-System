@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connect">Connect</string>
+    <string name="enter_ip_address">Enter IP Address</string>
+    <string name="music_sync_client">Music Sync Client</string>
+    <string name="next">NEXT</string>
+    <string name="play">PLAY</string>
+    <string name="prev">PREV</string>
+    <string name="todo">TODO</string>
+    <string name="music_sync">Music Sync</string>
+    <string name="unknown_artist">Unknown Artist</string>
+    <string name="ready_to_play">Ready to Play</string>
+    <string name="connected">Connected</string>
+</resources>

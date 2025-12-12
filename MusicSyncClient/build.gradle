@@ -1,0 +1,24 @@
+// MusicSyncClient/build.gradle
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // AGP 8.7.0 is rock-solid stable for Gradle 8.10
+        classpath 'com.android.tools.build:gradle:8.13.2'
+    }
+}
+
+// --- THIS IS THE PART YOU MISSED ---
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+// -----------------------------------
+
+tasks.register('clean', Delete) {
+    delete rootProject.buildDir
+}
